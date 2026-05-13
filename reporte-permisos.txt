@@ -1,0 +1,10 @@
+============================================
+  AUDITORÍA DE PERMISOS — mié 13 may 2026 00:51:28 -03
+============================================
+  [OK]  Usuario 'devops-deploy' existe
+  [OK]  /opt/deploy-app/scripts -> 750
+  [OK]  /opt/deploy-app/logs -> 770
+  [OK]  /opt/deploy-app/config -> 750
+  [OK]  Puede LEER config
+  [OK]  No puede ESCRIBIR config (correcto)
+============================================
